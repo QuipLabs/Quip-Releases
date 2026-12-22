@@ -24,7 +24,10 @@ Quip lets you replace ordinary controller quick chats with your own phrases and 
 
 ## Download & setup
 
-**Requirements:** Windows 10 or 11, 64-bit; an Xbox or XInput-compatible controller; Rocket League on PC with regular text chat available. Other controller types are not guaranteed to work.
+**Requirements:** Windows 10 or 11, 64-bit; an Xbox or XInput-compatible controller; Rocket League on PC with regular text chat available. Quip is a Windows application, not a console application.
+
+> [!IMPORTANT]
+> **PlayStation controllers are not natively supported in Quip 10.00.** DualShock 4 and DualSense users should not expect direct compatibility yet. Controllers presented to Windows as XInput devices may work, but this has not been verified. We are actively looking for PC players with PlayStation controllers to help test future support. [See beta testing details](#help-shape-quip).
 
 **Before installing:** Quip is unsigned. Download only from this repository, verify the SHA-256 checksum, and read [Safety & security](SECURITY.md). Quip is unofficial; review current game rules before use.
 
@@ -94,7 +97,13 @@ QuipLabs is looking for Rocket League players interested in testing upcoming fea
 
 Interested? Email [contact.quiplabs@gmail.com](mailto:contact.quiplabs@gmail.com?subject=Quip%20Beta%20Interest) with the subject **Quip Beta Interest**.
 
-Participation is completely free. Testing invitations will be sent as developmental builds become available.
+### PlayStation controller beta testers wanted
+
+We're especially looking for Windows PC players who use a PlayStation DualShock 4 or DualSense controller. Help us test controller detection, D-pad combinations, USB and Bluetooth connectivity, and future native PlayStation controller support.
+
+Email [contact.quiplabs@gmail.com](mailto:contact.quiplabs@gmail.com?subject=Quip%20PlayStation%20Beta%20Interest) with the subject **Quip PlayStation Beta Interest**. Include your controller model, Windows version, how you connect it (USB or Bluetooth), and whether you use controller-mapping software.
+
+Participation is completely free. Testing invitations will be sent as developmental builds become available. Native PlayStation compatibility is not available in the current stable release.
 
 ## Join the QuipLabs Club
 
