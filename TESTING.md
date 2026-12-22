@@ -98,6 +98,18 @@ We're especially interested in testers using DualShock 4, DualSense, Nintendo Sw
 
 To volunteer, see [Contact QuipLabs](CONTACT.md) or email [contact.quiplabs@gmail.com](mailto:contact.quiplabs@gmail.com?subject=Quip%20Beta%20Interest) with the subject **Quip Beta Interest**. Include your Windows version, controller model, connection type, and relevant results. Please do not send credentials or private settings files.
 
+### Beta tester recognition and privacy
+
+Beta testers can choose how they are credited in public testing summaries. Testers who opt in to numbered credit will receive a permanent tester number in the order in which they begin beta testing (not merely the order in which they email us).
+
+- **Number only:** for example, `Beta Tester 1`.
+- **Number and approved display name:** for example, `Beta Tester 2 (ExamplePlayer)`.
+- **No public credit:** testers may also choose not to be listed individually.
+
+The examples above are illustrative and do not represent actual testers. Assigned numbers are retained and not reused. Adding a display name is optional and requires the tester's explicit permission. We do not publish real names, email addresses, account identifiers, or private details without permission. Testers can request changes to their public attribution or removal of their credit by contacting the official QuipLabs email address.
+
+Future reports may reference a tester's chosen attribution alongside their controller model, version tested, and confirmed result, provided they agree to that publication. Public testing summaries will not disclose private correspondence. Participation and credit are voluntary and do not imply employment, endorsement, or guaranteed access to future builds.
+
 ## Test status definitions
 
 - **Passed:** the specific test completed successfully.
