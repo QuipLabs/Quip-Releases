@@ -4,6 +4,16 @@ QuipLabs develops Quip, a free, unofficial custom quick-chat utility for Rocket 
 
 **Official contact:** [contact.quiplabs@gmail.com](mailto:contact.quiplabs@gmail.com)
 
+## Official Communication Channels
+
+QuipLabs primarily communicates through its official email address and GitHub repository.
+
+We currently do not operate official Discord, TikTok, Instagram, or other social media accounts for direct communication.
+
+Any future official social media accounts will be announced through this repository.
+
+If someone contacts you claiming to represent QuipLabs through an unlisted platform, please verify their identity through our official email before sharing information or downloading files.
+
 ## Support and bug reports
 
 For ordinary questions, reproducible bugs, and feature suggestions, please use the [GitHub issue tracker](https://github.com/QuipLabs/Quip-Releases/issues) where others can benefit from the discussion. Check existing issues before opening a new one.
