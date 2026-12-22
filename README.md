@@ -4,6 +4,7 @@
   <p><strong>Your quick chats. Your personality. Always free.</strong></p>
   <p>Unofficial custom quick chats for Rocket League on Windows.</p>
   <p><a href="https://github.com/QuipLabs/Quip-Releases/releases/latest/download/QuipSetup.exe"><strong>⬇ Download Quip for Windows</strong></a> · <a href="https://github.com/QuipLabs/Quip-Releases/releases">Release history</a></p>
+  <p><a href="CONTACT.md">Contact QuipLabs</a> · <a href="mailto:contact.quiplabs@gmail.com">Email</a></p>
 </div>
 
 ## What is Quip?
