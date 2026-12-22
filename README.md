@@ -4,7 +4,11 @@
   <p><strong>Your quick chats. Your personality. Always free.</strong></p>
   <p>Unofficial custom quick chats for Rocket League on Windows.</p>
   <p><a href="https://github.com/QuipLabs/Quip-Releases/releases/latest/download/QuipSetup.exe"><strong>⬇ Download Quip for Windows</strong></a> · <a href="https://github.com/QuipLabs/Quip-Releases/releases">Release history</a></p>
-  <p><a href="CONTACT.md">Contact QuipLabs</a> · <a href="mailto:contact.quiplabs@gmail.com">Email</a></p>
+  <p>
+  <a href="CONTACT.md">Contact QuipLabs</a> ·
+  <a href="mailto:contact.quiplabs@gmail.com">Email</a> ·
+  <a href="mailto:contact.quiplabs@gmail.com?subject=Quip%20Beta%20Interest"><strong>Become a Beta Tester</strong></a>
+</p>
 </div>
 
 ## What is Quip?
@@ -17,6 +21,21 @@ Quip lets you replace ordinary controller quick chats with your own phrases and 
 - **Make it your own.** Edit every phrase, create presets, search and favorite packs, preview them, and import or export fixed-position preset files.
 - **Matching your style.** Customize the interface colors, rounded buttons, motion and in-game overlay.
 - **Simple installation.** Windows installer, optional desktop shortcut, uninstaller, and optional automatic update checks.
+
+## Help Shape Quip
+
+**We're looking for community beta testers!**
+
+QuipLabs is looking for Rocket League players interested in testing upcoming features, providing feedback, and helping improve Quip before future public releases.
+
+- Get early access to selected experimental builds.
+- Help identify bugs and suggest improvements.
+- Provide feedback on upcoming features and presets.
+- Participate regardless of your Rocket League rank or experience.
+
+Interested? Email **contact.quiplabs@gmail.com** with the subject **Quip Beta Interest**.
+
+Participation is completely free. Testing invitations will be sent as developmental builds become available.
 
 ## Download & setup
 
