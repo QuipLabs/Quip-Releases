@@ -14,6 +14,18 @@ Any future official social media accounts will be announced through this reposit
 
 If someone contacts you claiming to represent QuipLabs through an unlisted platform, please verify their identity through our official email before sharing information or downloading files.
 
+### Future Community Discord
+
+QuipLabs plans to introduce an official community Discord server in the future.
+
+The server is intended to provide a space for sharing custom presets, requesting new features, discussing Quip, participating in beta testing, and connecting with other community members.
+
+An official Discord server is not currently available, and no launch date has been announced.
+
+Once available, the official invitation link will be announced through the Quip GitHub release page. Until then, please use our official email address or GitHub repository for communication.
+
+Any server claiming to officially represent QuipLabs before this announcement should be considered unofficial.
+
 ## Support and bug reports
 
 For ordinary questions, reproducible bugs, and feature suggestions, please use the [GitHub issue tracker](https://github.com/QuipLabs/Quip-Releases/issues) where others can benefit from the discussion. Check existing issues before opening a new one.
