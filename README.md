@@ -37,6 +37,22 @@ Interested? Email **contact.quiplabs@gmail.com** with the subject **Quip Beta In
 
 Participation is completely free. Testing invitations will be sent as developmental builds become available.
 
+## Join the QuipLabs Club
+
+Want to represent Quip in Rocket League?
+
+Our in-game community club is open to interested players of all ranks.
+
+- **Club name:** QuipLabs
+- **Club tag:** [QUIP]
+- **Established:** 2026
+
+To request an invitation, email **contact.quiplabs@gmail.com** with the subject **Quip Club Interest** and include your Epic Games display name.
+
+Membership is completely optional, subject to available space, and is not required to use Quip.
+
+See you on the field!
+
 ## Download & setup
 
 **Requirements:** Windows 10 or 11, 64-bit; an Xbox or XInput-compatible controller; Rocket League on PC with regular text chat available. Other controller types are not guaranteed to work.
