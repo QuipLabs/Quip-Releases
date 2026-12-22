@@ -20,11 +20,15 @@ For content creator collaborations, community opportunities, partnerships, or re
 
 ### Official Creator Presets
 
-Are you a Rocket League content creator or professional player featured in a creator-inspired preset?
+Are you a Rocket League content creator or professional player?
 
-QuipLabs welcomes direct collaborations with creators who would like to personalize their own preset packs. Collaborating creators can choose their own quick-chat phrases and approve how their preset is presented in Quip.
+QuipLabs welcomes direct collaborations with creators interested in having their own personalized preset pack.
 
-With the creator's explicit permission, inspired presets may be converted into official creator-approved packs.
+Creators can provide their current in-game quick-chat layout and customize as many or as few phrases as they wish. QuipLabs will handle the remaining phrases, adaptive compatibility, development, and testing.
+
+The completed preset will be submitted to the creator for approval before public release.
+
+With explicit permission, creator-inspired presets may be converted into official creator-approved packs.
 
 All creator packs will remain completely free for Quip users.
 
