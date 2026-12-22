@@ -5,10 +5,10 @@
   <p>Unofficial custom quick chats for Rocket League on Windows.</p>
   <p><a href="https://github.com/QuipLabs/Quip-Releases/releases/latest/download/QuipSetup.exe"><strong>⬇ Download Quip for Windows</strong></a> · <a href="https://github.com/QuipLabs/Quip-Releases/releases">Release history</a></p>
   <p>
-  <a href="CONTACT.md">Contact QuipLabs</a> ·
-  <a href="mailto:contact.quiplabs@gmail.com">Email</a> ·
-  <a href="mailto:contact.quiplabs@gmail.com?subject=Quip%20Beta%20Interest"><strong>Become a Beta Tester</strong></a>
-</p>
+    <a href="CONTACT.md">Contact QuipLabs</a> ·
+    <a href="mailto:contact.quiplabs@gmail.com">Email</a> ·
+    <a href="mailto:contact.quiplabs@gmail.com?subject=Quip%20Beta%20Interest"><strong>Become a Beta Tester</strong></a>
+  </p>
 </div>
 
 ## What is Quip?
@@ -22,40 +22,11 @@ Quip lets you replace ordinary controller quick chats with your own phrases and 
 - **Matching your style.** Customize the interface colors, rounded buttons, motion and in-game overlay.
 - **Simple installation.** Windows installer, optional desktop shortcut, uninstaller, and optional automatic update checks.
 
-## Help Shape Quip
-
-**We're looking for community beta testers!**
-
-QuipLabs is looking for Rocket League players interested in testing upcoming features, providing feedback, and helping improve Quip before future public releases.
-
-- Get early access to selected experimental builds.
-- Help identify bugs and suggest improvements.
-- Provide feedback on upcoming features and presets.
-- Participate regardless of your Rocket League rank or experience.
-
-Interested? Email **contact.quiplabs@gmail.com** with the subject **Quip Beta Interest**.
-
-Participation is completely free. Testing invitations will be sent as developmental builds become available.
-
-## Join the QuipLabs Club
-
-Want to represent Quip in Rocket League?
-
-Our in-game community club is open to interested players of all ranks.
-
-- **Club name:** QuipLabs
-- **Club tag:** [QUIP]
-- **Established:** 2026
-
-To request an invitation, email **contact.quiplabs@gmail.com** with the subject **Quip Club Interest** and include your Epic Games display name.
-
-Membership is completely optional, subject to available space, and is not required to use Quip.
-
-See you on the field!
-
 ## Download & setup
 
 **Requirements:** Windows 10 or 11, 64-bit; an Xbox or XInput-compatible controller; Rocket League on PC with regular text chat available. Other controller types are not guaranteed to work.
+
+**Before installing:** Quip is unsigned. Download only from this repository, verify the SHA-256 checksum, and read [Safety & security](SECURITY.md). Quip is unofficial; review current game rules before use.
 
 1. [Download QuipSetup.exe](https://github.com/QuipLabs/Quip-Releases/releases/latest/download/QuipSetup.exe) from this repository.
 2. Run the installer and launch Quip. No Python installation is required.
@@ -65,6 +36,37 @@ See you on the field!
 6. When ready, turn Preview off, confirm bindings and arm Quip using F8 inside a match. Pause before leaving the match or entering menus. Start in a private match.
 
 Quip does not change Rocket League's settings automatically. The setup wizard can be replayed under Settings & setup.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/phrase-editor.png" alt="Quip quick chat editor showing personalized phrases" width="100%">
+      <br><b>Quick Chat Editor</b>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/overlay.png" alt="Quip overlay in Rocket League preview mode" width="80%">
+      <br><b>In-Game Overlay</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/presets.png" alt="Quip searchable preset library" width="100%">
+      <br><b>Preset Library</b>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/appearance.png" alt="Quip appearance customization settings" width="100%">
+      <br><b>Appearance Customization</b>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="screenshots/home.png" alt="Quip home screen showing current preset and setup shortcuts" width="50%">
+      <br><b>Home Screen</b>
+    </td>
+  </tr>
+</table>
 
 ## Controls
 
@@ -78,6 +80,37 @@ Quip does not change Rocket League's settings automatically. The setup wizard ca
 | Hold Down | Pre-game |
 
 Release the first direction, then press a second direction to choose one of four phrases. Quip uses these inputs to enter regular text chat, rather than modifying the native quick-chat system. Long holds select the pre/post-game groups manually; Quip does not read the match state.
+
+## Help Shape Quip
+
+**We're looking for community beta testers!**
+
+QuipLabs is looking for Rocket League players interested in testing upcoming features, providing feedback, and helping improve Quip before future public releases.
+
+- Get early access to selected experimental builds.
+- Help identify bugs and suggest improvements.
+- Provide feedback on upcoming features and presets.
+- Participate regardless of your Rocket League rank or experience.
+
+Interested? Email [contact.quiplabs@gmail.com](mailto:contact.quiplabs@gmail.com?subject=Quip%20Beta%20Interest) with the subject **Quip Beta Interest**.
+
+Participation is completely free. Testing invitations will be sent as developmental builds become available.
+
+## Join the QuipLabs Club
+
+Want to represent Quip in Rocket League?
+
+Our in-game community club is open to interested players of all ranks.
+
+- **Club name:** QuipLabs
+- **Club tag:** [QUIP]
+- **Established:** 2026
+
+To request an invitation, email [contact.quiplabs@gmail.com](mailto:contact.quiplabs@gmail.com?subject=Quip%20Club%20Interest) with the subject **Quip Club Interest** and include your Epic Games display name.
+
+Membership is completely optional, subject to available space, and is not required to use Quip.
+
+See you on the field!
 
 ## Frequently asked questions
 
@@ -109,7 +142,9 @@ Use Windows Installed apps or the Start menu uninstall shortcut. You can keep or
 
 Quip does not include telemetry or account logins. It stores settings locally and connects to GitHub to check and download updates.
 
+- [Contact QuipLabs](CONTACT.md)
 - [Privacy notice](PRIVACY.md)
+- [Quip Freeware License](LICENSE.md)
 - [Safety & security](SECURITY.md)
 - [Report a bug or suggest a feature](https://github.com/QuipLabs/Quip-Releases/issues)
 - [View all releases and checksums](https://github.com/QuipLabs/Quip-Releases/releases)
