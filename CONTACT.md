@@ -18,6 +18,16 @@ If you discover a potential vulnerability or have a privacy concern, please cont
 
 For content creator collaborations, community opportunities, partnerships, or requests for permission to redistribute Quip, use the subject `QuipLabs Inquiry` and explain what you have in mind. Quip is free to use; inquiries do not imply a paid service or endorsement.
 
+### Official Creator Presets
+
+Are you a Rocket League content creator or professional player featured in a creator-inspired preset?
+
+QuipLabs welcomes direct collaborations with creators who would like to personalize their own preset packs. Collaborating creators can choose their own quick-chat phrases and approve how their preset is presented in Quip.
+
+With the creator's explicit permission, inspired presets may be converted into official creator-approved packs.
+
+All creator packs will remain completely free for Quip users.
+
 ## Beta testing
 
 Interested in helping test future Quip releases? Email us with the subject `Quip Beta Interest`. Share your Windows version, controller type, and any relevant testing experience. Invitations and availability depend on future testing needs; contacting us does not guarantee early access.
